@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Student Registration</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="card">
+
+    <!-- Registration form -->
+    <section id="formView">
+      <h1>Course Registration</h1>
+      <p class="sub">Fill in your details to register.</p>
+
+      <form id="regForm" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="name">Full name</label>
+            <input type="text" id="name" name="name" placeholder="Asha Rao">
+            <small class="err"></small>
+          </div>
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="asha@example.com">
+            <small class="err"></small>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="phone">Phone</label>
+            <input type="tel" id="phone" name="phone" placeholder="9876543210">
+            <small class="err"></small>
+          </div>
+          <div class="field">
+            <label for="dob">Date of birth</label>
+            <input type="date" id="dob" name="dob">
+            <small class="err"></small>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label>Gender</label>
+            <div class="inline">
+              <label><input type="radio" name="gender" value="Female"> Female</label>
+              <label><input type="radio" name="gender" value="Male"> Male</label>
+              <label><input type="radio" name="gender" value="Other"> Other</label>
+            </div>
+            <small class="err"></small>
+          </div>
+          <div class="field">
+            <label for="course">Course</label>
+            <select id="course" name="course">
+              <option value="">Select a course</option>
+              <option>Web Development</option>
+              <option>Data Science</option>
+              <option>Cloud Computing</option>
+              <option>Cyber Security</option>
+            </select>
+            <small class="err"></small>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="address">Address</label>
+          <textarea id="address" name="address" rows="3" placeholder="Street, city, state, PIN"></textarea>
+          <small class="err"></small>
+        </div>
+
+        <div class="field">
+          <label class="check"><input type="checkbox" id="agree" name="agree" value="1"> I confirm the details above are correct.</label>
+          <small class="err"></small>
+        </div>
+
+        <button type="submit" id="submitBtn">Register</button>
+      </form>
+    </section>
+
+    <!-- Result view (filled after successful submit) -->
+    <section id="resultView" hidden>
+      <div class="badge">&#10003;</div>
+      <h1>Registration successful</h1>
+      <p class="sub" id="refLine"></p>
+      <dl id="details"></dl>
+      <div class="actions">
+        <button type="button" id="printBtn">Print</button>
+        <button type="button" id="newBtn" class="ghost">New registration</button>
+      </div>
+    </section>
+
+  </main>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
